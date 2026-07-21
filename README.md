@@ -130,3 +130,9 @@ The analyzed email was classified as **Likely Phishing** based on the following 
 - Social engineering lure (FREE DeWalt Drill)
 
 Although VirusTotal did not report the IP address or domains as malicious, the combination of technical and behavioral indicators strongly suggests that the email is a phishing attempt.
+
+
+
+
+ for more phishing email sample go for the below repo 
+ https://github.com/rf-peixoto/phishing_pot/blob/main/email/sample-10.eml
